@@ -1,15 +1,11 @@
-# Wolfe-Jam Homebrew Tap
+# Wolfe-Jam Homebrew Tap (moved)
+
+`bun-sticky` now lives in the FAF tap:
 
 ```bash
-brew install wolfe-jam/tap/bun-sticky
+brew install wolfe-jam/faf/bun-sticky
 ```
 
-## Formulae
+If you installed it from this tap, nothing to do: `tap_migrations.json` here moves it to `wolfe-jam/faf` at your next `brew update`.
 
-- **[bun-sticky](https://github.com/Wolfe-Jam/bun-sticky-zig)** — Zig-native FAF (`.faf`) context CLI. *Fastest bun under the sum.* Zero dependencies, tiny native binary, sub-ms. `faf score` / `--json` / `--badge` / `--min`.
-
-⭐ [Star it on GitHub](https://github.com/Wolfe-Jam/homebrew-tap): bookmarks it for you, helps other devs find it too.
-
----
-
-*Part of the FAF ecosystem · [faf.one](https://faf.one)*
+Other taps: [`wolfe-jam/faf`](https://github.com/Wolfe-Jam/homebrew-faf) (FAF tools) · [`wolfe-jam/mcp`](https://github.com/Wolfe-Jam/homebrew-mcp) (vendor-neutral MCP tools).
